@@ -1,0 +1,49 @@
+﻿@model IEnumerable<ProyectoCalculo.Models.RutaSegmento>
+
+@{
+    ViewBag.Title = "Consumo Gasolina";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>
+    Consumo de Gasolina entre dos puntos
+</h2>
+
+@Html.DropDownList(
+    "IdTipoVehiculo",
+    (SelectList)ViewBag.IdTipoVehiculo,
+    "-- Selecciona --",
+    new { @class = "form-control", id = "tipoVehiculo" }
+)
+
+<button id="btnCalcular" class="btn btn-primary">Calcular consumo</button>
+
+<h3 id="resultado" class="mt-3"></h3>
+
+
+@section scripts{
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Google Maps JS (restringe tu API key por HTTP referrer) -->
+    <script async defer
+            src="https://maps.googleapis.com/maps/api/js?key=TU_API_KEY&libraries=places&callback=initMap">
+    </script>
+
+    <script>
+  $('#btnCalcular').click(function () {
+  const id = parseInt($('#tipoVehiculo').val() || 0);
+  if (!id) { alert('Selecciona un vehículo'); return; }
+
+  $.post('@Url.Action("CalcularRuta","RutaSegmentoes")', { idTipoVehiculo: id })
+   .done(function (r) {
+      if (!r.ok) { alert(r.msg); return; }
+      $('#resultado').html(`<b>Consumo total:</b> ${r.consumoTotal} litros`);
+   })
+   .fail(function () {
+      alert('Error al calcular');
+   });
+});
+
+    </script>
+}
+

@@ -1,0 +1,75 @@
+﻿@model ProyectoCalculo.Models.RutaSegmento
+
+@{
+    ViewBag.Title = "Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>RutaSegmento</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.LatInicio)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.LatInicio)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.LngInicio)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.LngInicio)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.LatFin)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.LatFin)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.LngFin)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.LngFin)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.AltInicio)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.AltInicio)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.AltFin)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.AltFin)
+        </dd>
+
+        <dt>
+            @Html.DisplayNameFor(model => model.DistanciaMetros)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.DistanciaMetros)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.IdRuta }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>

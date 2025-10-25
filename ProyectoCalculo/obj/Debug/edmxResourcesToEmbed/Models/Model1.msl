@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="ProyectoCalculoDosModelStoreContainer" CdmEntityContainer="ProyectoCalculoDosEntities">
+    <EntitySetMapping Name="RutaSegmentoes">
+      <EntityTypeMapping TypeName="ProyectoCalculoDosModel.RutaSegmento">
+        <MappingFragment StoreEntitySet="RutaSegmento">
+          <ScalarProperty Name="IdRuta" ColumnName="IdRuta" />
+          <ScalarProperty Name="LatInicio" ColumnName="LatInicio" />
+          <ScalarProperty Name="LngInicio" ColumnName="LngInicio" />
+          <ScalarProperty Name="LatFin" ColumnName="LatFin" />
+          <ScalarProperty Name="LngFin" ColumnName="LngFin" />
+          <ScalarProperty Name="AltInicio" ColumnName="AltInicio" />
+          <ScalarProperty Name="AltFin" ColumnName="AltFin" />
+          <ScalarProperty Name="DistanciaMetros" ColumnName="DistanciaMetros" />
+          <ScalarProperty Name="Pendiente" ColumnName="Pendiente" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TipoVehiculoes">
+      <EntityTypeMapping TypeName="ProyectoCalculoDosModel.TipoVehiculo">
+        <MappingFragment StoreEntitySet="TipoVehiculo">
+          <ScalarProperty Name="ConsumoGasolina" ColumnName="ConsumoGasolina" />
+          <ScalarProperty Name="Nombre" ColumnName="Nombre" />
+          <ScalarProperty Name="IdTipoVehiculo" ColumnName="IdTipoVehiculo" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

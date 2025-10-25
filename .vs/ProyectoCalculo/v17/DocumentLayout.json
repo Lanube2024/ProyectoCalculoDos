@@ -1,0 +1,178 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\proyectocalculo\\services\\calcularconsumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|solutionrelative:proyectocalculo\\services\\calcularconsumo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\proyectocalculo\\controllers\\rutasegmentoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|solutionrelative:proyectocalculo\\controllers\\rutasegmentoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|c:\\users\\marvi\\source\\repos\\proyectocalculo\\proyectocalculo\\views\\rutasegmentoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|solutionrelative:proyectocalculo\\views\\rutasegmentoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\proyectocalculo\\models\\tipovehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|solutionrelative:proyectocalculo\\models\\tipovehiculo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\proyectocalculo\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|solutionrelative:proyectocalculo\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\proyectocalculo\\services\\goglemapsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|solutionrelative:proyectocalculo\\services\\goglemapsservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\proyectocalculo\\models\\rutasegmento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|solutionrelative:proyectocalculo\\models\\rutasegmento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\proyectocalculo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|solutionrelative:proyectocalculo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\proyectocalculo\\controllers\\tipovehiculoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D55DB6DB-5C03-43FB-937E-382BE7243EF0}|ProyectoCalculo\\ProyectoCalculo.csproj|solutionrelative:proyectocalculo\\controllers\\tipovehiculoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Views\\RutaSegmentoes\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoCalculo\\Views\\RutaSegmentoes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Views\\RutaSegmentoes\\Index.cshtml",
+              "RelativeToolTip": "ProyectoCalculo\\Views\\RutaSegmentoes\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwC4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-22T04:14:30.276Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RutaSegmentoesController.cs",
+              "DocumentMoniker": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Controllers\\RutaSegmentoesController.cs",
+              "RelativeDocumentMoniker": "ProyectoCalculo\\Controllers\\RutaSegmentoesController.cs",
+              "ToolTip": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Controllers\\RutaSegmentoesController.cs",
+              "RelativeToolTip": "ProyectoCalculo\\Controllers\\RutaSegmentoesController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowFIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T02:53:20.774Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "ProyectoCalculo\\Models\\Model1.edmx",
+              "ToolTip": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "ProyectoCalculo\\Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-10-22T02:35:38.606Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalcularConsumo.cs",
+              "DocumentMoniker": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Services\\CalcularConsumo.cs",
+              "RelativeDocumentMoniker": "ProyectoCalculo\\Services\\CalcularConsumo.cs",
+              "ToolTip": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Services\\CalcularConsumo.cs",
+              "RelativeToolTip": "ProyectoCalculo\\Services\\CalcularConsumo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:34:53.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TipoVehiculo.cs",
+              "DocumentMoniker": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Models\\TipoVehiculo.cs",
+              "RelativeDocumentMoniker": "ProyectoCalculo\\Models\\TipoVehiculo.cs",
+              "ToolTip": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Models\\TipoVehiculo.cs",
+              "RelativeToolTip": "ProyectoCalculo\\Models\\TipoVehiculo.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAArwBIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:13:02.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GogleMapsServices.cs",
+              "DocumentMoniker": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Services\\GogleMapsServices.cs",
+              "RelativeDocumentMoniker": "ProyectoCalculo\\Services\\GogleMapsServices.cs",
+              "ToolTip": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Services\\GogleMapsServices.cs",
+              "RelativeToolTip": "ProyectoCalculo\\Services\\GogleMapsServices.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T02:45:26.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RutaSegmento.cs",
+              "DocumentMoniker": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Models\\RutaSegmento.cs",
+              "RelativeDocumentMoniker": "ProyectoCalculo\\Models\\RutaSegmento.cs",
+              "ToolTip": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Models\\RutaSegmento.cs",
+              "RelativeToolTip": "ProyectoCalculo\\Models\\RutaSegmento.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T02:36:34.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TipoVehiculoesController.cs",
+              "DocumentMoniker": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Controllers\\TipoVehiculoesController.cs",
+              "RelativeDocumentMoniker": "ProyectoCalculo\\Controllers\\TipoVehiculoesController.cs",
+              "ToolTip": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Controllers\\TipoVehiculoesController.cs",
+              "RelativeToolTip": "ProyectoCalculo\\Controllers\\TipoVehiculoesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T05:15:48.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProyectoCalculo\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\marvi\\source\\repos\\ProyectoCalculo\\ProyectoCalculo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProyectoCalculo\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T05:16:14.062Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

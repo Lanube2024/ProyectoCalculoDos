@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="ProyectoCalculoDosModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="RutaSegmento">
+    <Key>
+      <PropertyRef Name="IdRuta" />
+    </Key>
+    <Property Name="IdRuta" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="LatInicio" Type="decimal" Precision="5" Scale="3" />
+    <Property Name="LngInicio" Type="decimal" Precision="5" Scale="3" />
+    <Property Name="LatFin" Type="decimal" Precision="5" Scale="3" />
+    <Property Name="LngFin" Type="decimal" Precision="5" Scale="3" />
+    <Property Name="AltInicio" Type="decimal" Precision="5" Scale="3" />
+    <Property Name="AltFin" Type="decimal" Precision="5" Scale="3" />
+    <Property Name="DistanciaMetros" Type="decimal" Precision="5" Scale="3" />
+    <Property Name="Pendiente" Type="decimal" Precision="5" Scale="3" />
+  </EntityType>
+  <EntityType Name="TipoVehiculo">
+    <Key>
+      <PropertyRef Name="IdTipoVehiculo" />
+    </Key>
+    <Property Name="IdTipoVehiculo" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Nombre" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="ConsumoGasolina" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityContainer Name="ProyectoCalculoDosModelStoreContainer">
+    <EntitySet Name="RutaSegmento" EntityType="Self.RutaSegmento" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TipoVehiculo" EntityType="Self.TipoVehiculo" Schema="dbo" store:Type="Tables" />
+  </EntityContainer>
+</Schema>
